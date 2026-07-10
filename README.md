@@ -1,45 +1,115 @@
-# Task 3 - Customer Segmentation
+# 📊 Customer Segmentation using K-Means Clustering
 
-## Objective
-The objective of this project is to segment customers into different groups based on their characteristics using Machine Learning (K-Means Clustering). This helps businesses understand customer behavior and create targeted marketing strategies.
+## 📌 Project Overview
 
-## Dataset
-- Telco Customer Churn Dataset
-- Total Records: 7043
-- Features: 31
+This project focuses on customer segmentation using the **Telco Customer Churn Dataset**. The goal is to group customers into meaningful segments based on their behavior and spending patterns. By applying the **K-Means Clustering** algorithm, businesses can better understand different customer groups and make data-driven decisions for marketing and customer retention.
 
-## Technologies Used
+---
+
+## 🎯 Objective
+
+- Perform customer segmentation using Machine Learning.
+- Group customers based on tenure, monthly charges, and total charges.
+- Identify different customer profiles.
+- Visualize customer clusters for better business insights.
+
+---
+
+## 📂 Dataset
+
+- **Dataset:** Telco Customer Churn Dataset
+- **Total Records:** 7,043
+- **Features Used:**
+  - Tenure
+  - MonthlyCharges
+  - TotalCharges
+
+---
+
+## 🛠️ Technologies Used
+
 - Python
+- Jupyter Notebook
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- Jupyter Notebook
 
-## Steps Performed
-- Imported required libraries
-- Loaded the dataset
-- Cleaned the data
-- Selected important customer features
-- Applied K-Means clustering
-- Created 4 customer segments
-- Visualized customer clusters
-- Saved the segmented dataset
+---
 
-## Results
-Four customer segments were successfully created:
-- Cluster 0 – Loyal customers with low monthly charges
-- Cluster 1 – Premium long-term customers
-- Cluster 2 – New customers with low spending
-- Cluster 3 – New customers with high monthly charges
+## 📋 Project Workflow
 
-## Output
-- Customer_Segmentation_Output.csv
+1. Imported the required libraries.
+2. Loaded the dataset.
+3. Cleaned and preprocessed the data.
+4. Selected important numerical features.
+5. Standardized the data using StandardScaler.
+6. Applied the Elbow Method to determine the optimal number of clusters.
+7. Built a K-Means Clustering model.
+8. Assigned customers to clusters.
+9. Visualized customer segments.
+10. Exported the final segmented dataset.
 
-## Author
+---
+
+## 📊 Customer Segments
+
+The K-Means algorithm divided customers into **4 distinct clusters**.
+
+| Cluster | Description |
+|---------|-------------|
+| Cluster 0 | Loyal customers with long tenure and lower monthly charges |
+| Cluster 1 | Premium customers with high monthly charges and high total spending |
+| Cluster 2 | New customers with low spending |
+| Cluster 3 | Customers with shorter tenure and higher monthly charges |
+
+---
+
+## 📈 Visualizations
+
+The project includes the following visualizations:
+
+- Elbow Method
+- Cluster Distribution
+- Customer Segmentation Scatter Plot
+
+---
+
+## 📁 Project Structure
+
+```
+Task3_Customer_Segmentation/
+│── customer_segmentation.ipynb
+│── Cleaned_Telco_Customer_Churn.csv
+│── Customer_Segmentation_Output.csv
+│── README.md
+```
+
+---
+
+## 📌 Results
+
+- Successfully segmented **7,043 customers** into **4 clusters**.
+- Identified customer groups with different spending and subscription behaviors.
+- Generated insights that can support targeted marketing strategies and customer retention initiatives.
+
+---
+
+## 🚀 Future Improvements
+
+- Test additional clustering algorithms such as DBSCAN or Hierarchical Clustering.
+- Include more customer features for deeper segmentation.
+- Build an interactive dashboard using Power BI or Streamlit.
+
+---
+
+## 👨‍💻 Author
+
 **Harsha Taj**
 
-BE Computer Science Engineering
+Computer Science Engineering Student | Aspiring Data Analyst
 
-Data Analytics Intern
+---
+
+## ⭐ If you found this project useful, consider giving it a star on GitHub!
